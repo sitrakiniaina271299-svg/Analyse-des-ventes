@@ -22,3 +22,7 @@
 ![Tableau de bord des ventes](saison.png)
 ## 7. Résultats et recommandation
 - Rapport de vente.docx
+## Devise utilisée
+
+Les indicateurs financiers sont exprimés
+en shillings kényans (KES).
