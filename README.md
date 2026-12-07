@@ -21,3 +21,4 @@
 ## 6. Tableau de bord - Analyse saisonnière
 ![Tableau de bord des ventes](saison.png)
 ## 7. Résultats et recommandation
+- Rapport de vente.docx
