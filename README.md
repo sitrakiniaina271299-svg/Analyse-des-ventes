@@ -15,7 +15,9 @@
 ## 3. Tableau de bord - Indicateurs clés de performance (KPI)
 ![Tableau de bord des ventes](prin.png)
 ## 4. Tableau de bord - Analyse des magasins
- ![Tableau de bord des ventes](magasin.png)
+ ![Tableau de bord des ventes](Magasin.png)
 ## 5. Tableau de bord - Analyse des produits
+![Tableau de bord des ventes](Produit.png)
 ## 6. Tableau de bord - Analyse saisonnière
+![Tableau de bord des ventes](saison.png)
 ## 7. Résultats et recommandation
