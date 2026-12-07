@@ -6,14 +6,14 @@
 - Création des mesures DAX (chiffres d' affaires total, total de coût, total de profit, marge bénéficiaire et quantité totale vendue)
 - Réalisation de tableau de bord : indicateurs clé de performance, magasins, produits et saisons.
 
-# 2. Objectifs d' étude:
+## 2. Objectifs d' étude:
 - Le magasin affiche les meilleurs performances globales
 - La catégorie qui génère la marge bénéficiaire la plus élevée
 - Les tendances saisonnières dans les ventes
 - Les produits qui se vendent beaucoup mais génèrent pue de profit
 
-# 3. Tableau de bord - Indicateurs clés de performance (KPI)
-# 4. Tableau de bord - Analyse des magasins
-# 5. Tableau de bord - Analyse des produits
-# 6. Tableau de bord - Analyse saisonnière
-# 7. Résultats et recommandation
+## 3. Tableau de bord - Indicateurs clés de performance (KPI)
+## 4. Tableau de bord - Analyse des magasins
+## 5. Tableau de bord - Analyse des produits
+## 6. Tableau de bord - Analyse saisonnière
+## 7. Résultats et recommandation
