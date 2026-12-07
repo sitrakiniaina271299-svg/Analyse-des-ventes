@@ -1,10 +1,10 @@
 # Projet de portefeuille d' analyse de données - analyse de ventes : superstor (POWER BI)
 # Projet personnel 
 ## 1. Démarche pour réaliser l' analyse de ventes:
-- Préparation de données par power query
-- Modélisation de données
-- Création des mesures DAX (chiffres d' affaires, total de coût, total de profit, marge de profit et total de quantité)
-- Réalisation de tableau de bord : indicateurs clé, magasin, produit et saison.
+- Préparation et nettoyage des données : utilisation de Power Query pour nettoyer, transformer et structurer les données.
+- Modélisation de données : organisation des tables et mise en place des relations entre elles.
+- Création des mesures DAX (chiffres d' affaires total, total de coût, total de profit, marge bénéficiaire et quantité totale vendue)
+- Réalisation de tableau de bord : indicateurs clé de performance, magasins, produits et saisons.
 
 # 2. Objectifs d' étude:
 - Le magasin affiche les meilleurs performances globales
@@ -12,7 +12,8 @@
 - Les tendances saisonnières dans les ventes
 - Les produits qui se vendent beaucoup mais génèrent pue de profit
 
-# 3. Tableau de bord pour KPI
-# 4. Tableau de bord pour magasin 
-# 5. Tableau de bord pour produit 
-# 6. Tableau de bord pour saison 
+# 3. Tableau de bord - Indicateurs clés de performance (KPI)
+# 4. Tableau de bord - Analyse des magasins
+# 5. Tableau de bord - Analyse des produits
+# 6. Tableau de bord - Analyse saisonnière
+# 7. Résultats et recommandation
