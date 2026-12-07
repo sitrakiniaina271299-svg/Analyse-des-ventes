@@ -13,7 +13,9 @@
 - Les produits qui se vendent beaucoup mais génèrent pue de profit
 
 ## 3. Tableau de bord - Indicateurs clés de performance (KPI)
+![Tableau de bord des ventes](prin.png)
 ## 4. Tableau de bord - Analyse des magasins
+ ![Tableau de bord des ventes](magasin.png)
 ## 5. Tableau de bord - Analyse des produits
 ## 6. Tableau de bord - Analyse saisonnière
 ## 7. Résultats et recommandation
