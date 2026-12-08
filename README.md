@@ -1,4 +1,4 @@
-# Projet de portefeuille d' analyse de données - analyse de ventes : superstor (POWER BI)
+# Projet de portefeuille d' analyse de données - analyse de ventes : FreshChoice (POWER BI)
 # Projet personnel 
 ## 1. Démarche pour réaliser l' analyse de ventes:
 - Préparation et nettoyage des données : utilisation de Power Query pour nettoyer, transformer et structurer les données.
